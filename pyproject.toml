@@ -55,7 +55,7 @@ Changelog = "https://github.com/SAP/swagger-plugin-for-sphinx/blob/main/CHANGELO
 dev = [
     "pre-commit==4.7.0",
     "pylint==4.1.5",
-    "black==26.10.1",
+    "black==26.12.0",
     "isort==9.0.2",
     "flake8==7.5.0",
     "flake8-tergeo==26.11.30.0",
