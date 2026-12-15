@@ -60,7 +60,7 @@ dev = [
     "flake8==7.5.0",
     "flake8-tergeo==26.11.30.0",
     "mypy==2.4.1",
-    "types-docutils==0.23.0.20261122",
+    "types-docutils==0.23.1.20261212",
     "yesqa==1.5.0",
     "types-PyYAML==6.0.12.20261206",
     "pyupgrade==3.22.0",
