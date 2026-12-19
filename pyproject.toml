@@ -59,7 +59,7 @@ dev = [
     "isort==9.0.2",
     "flake8==7.5.0",
     "flake8-tergeo==26.11.30.0",
-    "mypy==2.4.1",
+    "mypy==2.5.0",
     "types-docutils==0.23.1.20261215",
     "yesqa==1.5.0",
     "types-PyYAML==6.0.12.20261217",
